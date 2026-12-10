@@ -1,0 +1,16 @@
+[package]
+name = "ascii_cinema"
+version = "0.4.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+image = "0.25"
+ratatui = "0.29"
+rodio = { version = "0.19", default-features = false }
+zstd = "0.13"
+
+[build-dependencies]
+ffmpeg-sidecar = "2.1"
